@@ -1,3 +1,23 @@
+# Hi, I'm Mowaddat Zahra 👋
+
+🎓 Computer Science Student at the University of Azad Jammu and Kashmir (UAJK)
+🚀 Building projects to solve real-world problems
+💻 Passionate about C++, Object-Oriented Programming, Algorithms and Networking
+
+
+## 🔭 What I'm Working On
+- Strengthening my skills in C++ and OOP
+- Building projects in C++ and Python
+- Exploring networking and algorithms
+
+## 🌱 Currently Learning
+- Data Structures and Algorithms
+- Computer Networking
+- Git and GitHub workflows
+
+## 🤝 Open to
+Internships, collaboration on open-source projects, and learning opportunities.
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mowaddat-zahra-497068407) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:syedamnaqvi90@gmail.com) 
